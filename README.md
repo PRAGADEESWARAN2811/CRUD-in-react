@@ -120,8 +120,6 @@ npm run analyze
 ```
 That's all for Reactjs frontend Part
 
-### Rails Part
-
 To do CRUD operation, you also need backend.
 You can use any backend, you like.
 
