@@ -1,8 +1,6 @@
-
 A simple CRUD application build with react, redux, redux-thunk, webpack4 followed industry standard coding pattern with production build ready.
 
 [CLICK TO SEE FRONTEND DEMO](https://reactjs-rails-crud-app.firebaseapp.com/)
-
 
 * Ready to start React Redux App
 * SASS, CSS and Image loader all configured
