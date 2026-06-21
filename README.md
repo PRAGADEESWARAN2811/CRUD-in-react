@@ -3,9 +3,6 @@ A simple CRUD application build with react, redux, redux-thunk, webpack4 followe
 
 [CLICK TO SEE FRONTEND DEMO](https://reactjs-rails-crud-app.firebaseapp.com/)
 
-[RAILS BACKEND API ](https://rails-api-only.herokuapp.com/v1/macros)
- 
-[CLICK TO SEE DEMO Video](https://www.youtube.com/watch?v=yqu9Vuev6mU&t=3s)
 
 * Ready to start React Redux App
 * SASS, CSS and Image loader all configured
