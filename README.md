@@ -1,5 +1,4 @@
-# Simple CRUD (Create Read Update Delete) in React Js.
- [![GitHub license](https://img.shields.io/badge/license-MIT-lime.svg)](https://github.com/cloud-github/reactjs-crud/blob/master/LICENSE) [![Build Status](https://travis-ci.org/cloud-github/react-redux-thunk-react-router-webpack4-eslint-loaders-pre-configured-boilerplate.svg?branch=master)](https://travis-ci.org/cloud-github/react-redux-thunk-react-router-webpack4-eslint-loaders-pre-configured-boilerplate)
+
 A simple CRUD application build with react, redux, redux-thunk, webpack4 followed industry standard coding pattern with production build ready.
 
 [CLICK TO SEE FRONTEND DEMO](https://reactjs-rails-crud-app.firebaseapp.com/)
@@ -133,11 +132,6 @@ You can use any backend, you like.
 
 OR, You can clone this ready made ruby on rails backend.
 
-```CLI
-git clone https://github.com/cloud-github/rails_api_only.git
-```
-
-Follow further instructions using this link.  https://github.com/cloud-github/rails_api_only.git
 
 If you like the project, please don't forget to give a star. Thanks in advance.
 
